@@ -1,0 +1,17 @@
+ header{
+   background-color: skyblue;
+
+ }
+ body{
+    margin-right:20px;
+    margin-top:20px;
+    margin-left:20px;
+    margin-bottom:20px;
+    padding:20px;
+    background-color:teal;
+    color: black;
+
+}
+footer{
+   background-color: grey;
+}
